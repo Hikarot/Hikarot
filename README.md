@@ -37,11 +37,7 @@ Mình là **Hikarot** — một **Web Developer** tập trung vào việc xây d
 ### 🛠️ Công nghệ sử dụng
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,php,html,css,tailwind,react,nodejs,git,github,vscode&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,php,html,css,tailwind,react,nodejs,git,github,vscode&theme=light" />
-    <img alt="Tech Stack" src="https://skillicons.dev/icons?i=ts,js,php,html,css,tailwind,react,nodejs,git,github,vscode&theme=dark" />
-  </picture>
+  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=ts,js,php,html,css,tailwind,react,nodejs,mysql,git,github,vscode&theme=dark" />
 </div>
 
 ---
