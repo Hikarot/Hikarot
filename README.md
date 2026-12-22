@@ -30,6 +30,7 @@ Mình là **Hikarot** — một **Web Developer** tập trung vào việc xây d
 - 🔭 Đang phát triển: **[animode-store](https://github.com/Hikarot/animode-store)** — dự án web thương mại điện tử với TypeScript
 - 🎯 Trọng tâm: Giao diện responsive, cấu trúc code rõ ràng và trải nghiệm người dùng chỉn chu
 - 💬 Sẵn sàng trao đổi & cộng tác về: **Frontend, Fullstack Web & UI/UX**
+- 🏄 Trải nghiệm game: **[SURF! — Ocean Conservation](https://hikarot.github.io/game-surf/)** — mini game lướt sóng chơi trực tiếp trên trình duyệt
 - 📫 Liên hệ trực tiếp: **[lytuantai1611@gmail.com](mailto:lytuantai1611@gmail.com)**
 
 ---
